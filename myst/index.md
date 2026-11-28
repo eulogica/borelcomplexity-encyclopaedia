@@ -58,8 +58,9 @@ experts.
 [](#sec-polish-subgroups)–[](#sec-operator-ranges) were drafted
 with the help of an AI assistant from the editor's manuscript
 {cite}`LupiniPolishSubgroups2026` and from the full texts of the works cited,
-with every attribution and locator checked against the full text and every
-journal record against Crossref. Their terminology, in which Polish subgroups
+with the attributions and locators checked against the full texts or against
+the manuscript's own record of its verified sources, and the journal records
+against Crossref. Their terminology, in which Polish subgroups
 are the subgroups usually called Polishable, is that of the manuscript.
 [](#sec-proofs-polish-subgroups)–[](#sec-proofs-operator-ranges)
 reproduce the manuscript itself, an amended edition of the paper
