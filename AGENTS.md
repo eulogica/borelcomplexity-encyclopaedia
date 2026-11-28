@@ -1,10 +1,10 @@
 # Instructions for authors and AI agents
 
 > **This wiki is moving into ModernMath (28 November 2026).** It becomes the part
-> "Borel" of ModernMath, a living, hypertextual encyclopaedia of modern mathematics
+> "Borel complexity" of ModernMath, a living, hypertextual encyclopaedia of modern mathematics
 > at modernmath.com. Do not add or change entries in this repository. Work in the
 > repository `eulogica/topdyn-encyclopaedia` (to be renamed `eulogica/modernmath`), on the
-> branch `modernmath`, in `latex/entries/complexity/` and `myst/complexity/`, after reading
+> branch `modernmath`, in `latex/entries/borel-complexity/` and `myst/borel-complexity/`, after reading
 > MERGE-PLAN.md and AGENTS.md there. Changes made here after this notice are not carried
 > over.
 
