@@ -1483,7 +1483,11 @@ in the preceding proof.
 :::
 
 (sec-cc-encyclopaedia-proofs)=
-## Proofs of the statements in [](#sec-polish-subgroups)–[](#sec-operator-ranges)
+## Proofs of the statements on Polish subgroups and operator ranges
+
+This subsection derives the statements of
+[](#sec-polish-subgroups)–[](#sec-operator-ranges) from those of
+the manuscript.
 
 :::{prf:proof}
 *Proof of {prf:ref}`thm-cc-potential-coset`.* The equivalence is {prf:ref}`thm-cc-polishable-complexity`(3), and its case
