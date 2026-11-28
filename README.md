@@ -1,9 +1,9 @@
 # Borel complexity
 
-**Website: <https://borelcomplexity.org>** (MyST version; the LaTeX version
-is at <https://borelcomplexity.org/latex/>, the interactive proof tree of
-all statements at <https://borelcomplexity.org/proof-tree/>, and the proof
-trees of the main results at <https://borelcomplexity.org/proof-tree/main/>).
+**Website: <https://modernmath.com/borel-complexity>** (MyST version; the LaTeX version
+is at <https://modernmath.com/borel-complexity/latex/>, the interactive proof tree of
+all statements at <https://modernmath.com/borel-complexity/proof-tree/>, and the proof
+trees of the main results at <https://modernmath.com/borel-complexity/proof-tree/main/>).
 Every page links to its source file in this repository. To propose a change,
 see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -56,7 +56,8 @@ myst build --html            # static site in myst/_build/html
 ```
 
 The GitHub workflow builds everything on every push and publishes the `main`
-branch to <https://borelcomplexity.org> through GitHub Pages: the mystmd
+branch to <https://modernmath.com/borel-complexity> through GitHub Pages and the ModernMath site
+(repository `eulogica/modern-math`): the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
 ## Contributing

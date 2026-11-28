@@ -1,6 +1,8 @@
 name: Build and deploy the encyclopaedia
 
-# Published at https://borelcomplexity.org (GitHub Pages, custom domain):
+# Published at https://modernmath.com/borel-complexity/. GitHub Pages hosts the build at
+# https://eulogica.github.io/borelcomplexity-encyclopaedia/ and the ModernMath site (repository
+# eulogica/modern-math, on Vercel) serves it under modernmath.com/borel-complexity/.
 #   /        the MyST version, built with mystmd (the newer MyST engine)
 #   /latex/  the LaTeX version (permanent tags, dependency graph, PDF)
 # The Sphinx build of the MyST files is still run as a check but not published.
@@ -50,6 +52,9 @@ jobs:
 
       - name: Build MyST version with mystmd (site root)
         working-directory: myst
+        env:
+          # The site is served under modernmath.com/borel-complexity/, so mystmd must prefix its links.
+          BASE_URL: /borel-complexity
         run: |
           npm install -g mystmd
           python3 tools/source_links.py
