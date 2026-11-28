@@ -58,7 +58,9 @@ Let $G$ be a Polish group and $H\leq G$ a subgroup with the relative topology.
 Then $H$ is Polish if and only if $H$ is $G_\delta$ in $G$
 (Proposition 2.2.1 of {cite}`Gao2009`), if and only if $H$ is closed in $G$
 (Exercise 9.6 of {cite}`Kechris1995`). A countable product of Polish groups is a
-Polish group (Proposition 2.2.3 of {cite}`Gao2009`).
+Polish group (Proposition 2.2.3 of {cite}`Gao2009`). Subgroups that carry a Polish
+group topology of their own, possibly finer than the relative topology, are
+the Polish subgroups of [](#sec-polish-subgroups).
 :::
 
 :::{prf:theorem} Pettis

@@ -29,6 +29,15 @@ project:
     - file: entries/11-countable-structures.md
     - file: entries/12-turbulence.md
     - file: entries/13-benchmarks.md
+    - file: entries/14-polish-subgroups.md
+    - file: entries/15-complexity-classes.md
+    - file: entries/16-operator-ranges.md
+    - file: entries/17-proofs-polish-subgroups.md
+    - file: entries/18-proofs-complexity.md
+    - file: entries/19-proofs-coset-maps.md
+    - file: entries/20-proofs-existence.md
+    - file: entries/21-proofs-frechet-banach.md
+    - file: entries/22-proofs-operator-ranges.md
   exclude:
     - bibliography.md
 site:

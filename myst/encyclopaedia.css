@@ -35,3 +35,9 @@ img.la-monogram { display: block; margin: 0.4rem 0 1.2rem !important; }
   max-height: 200px; margin: 0 auto; border-radius: 4px; }
 /* The DAT logo and the ERC + EU logo above the funding statement. */
 .la-funding img { max-height: 130px; background: #ffffff; padding: 6px; box-sizing: content-box; }
+
+/* Nested numbered lists are labelled a, b, ... as in the LaTeX version, so that
+   references such as "case (2b)" match. */
+ol ol {
+  list-style-type: lower-alpha;
+}
