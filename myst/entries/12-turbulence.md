@@ -42,9 +42,10 @@ particular, $E^X_G$ does not admit classification by countable structures
 
 For $1\leq p<\infty$, $\ell^p$ is the set of $x\in\mathbb{R}^{\mathbb{N}}$
 with $\sum_n|x_n|^p<\infty$, and $c_0$ the set of sequences converging to
-$0$. They are Borel subgroups of $\mathbb{R}^{\mathbb{N}}$ that are
-*Polishable*: their Banach space topologies are Polish group topologies
-generating their Borel structure (Definition 8.2.3 of {cite}`Gao2009`). The coset
+$0$. They are Polish subgroups of $\mathbb{R}^{\mathbb{N}}$
+({prf:ref}`def-cc-polish-subgroup`): their Banach space topologies are
+Polish group topologies generating their Borel structure; in the terminology
+of Definition 8.2.3 of {cite}`Gao2009` they are *Polishable*. The coset
 equivalence relations $x\mathrel{E_{\ell^p}}y\iff x-y\in\ell^p$ and
 $x\mathrel{E_{c_0}}y\iff x-y\in c_0$ on $\mathbb{R}^{\mathbb{N}}$ are the
 orbit equivalence relations of the translation actions of these Polish groups
@@ -54,7 +55,7 @@ orbit equivalence relations of the translation actions of these Polish groups
 :::{prf:theorem}
 :label: thm-translation-turbulent
 
-Let $G\subseteq\mathbb{R}^{\mathbb{N}}$ be a Polishable subgroup that is
+Let $G\subseteq\mathbb{R}^{\mathbb{N}}$ be a Polish subgroup that is
 *strongly dense*: $G\neq\mathbb{R}^{\mathbb{N}}$, but every finite
 sequence $(x_0,\dots,x_{n-1})$ of reals is the beginning of some element of
 $G$. Then the translation action of $G$ on $\mathbb{R}^{\mathbb{N}}$ is
@@ -71,7 +72,7 @@ they do not admit classification by countable structures
 :::
 
 :::{prf:proof}
-The groups $\ell^p$ and $c_0$ are strongly dense Polishable subgroups of
+The groups $\ell^p$ and $c_0$ are strongly dense Polish subgroups of
 $\mathbb{R}^{\mathbb{N}}$, so their translation actions are turbulent by
 {prf:ref}`thm-translation-turbulent`. A Borel $S_\infty$-space is Borel
 isomorphic to a Polish $S_\infty$-space

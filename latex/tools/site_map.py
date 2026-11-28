@@ -35,6 +35,8 @@ STRANDS = [
     ("04-borel-hierarchy", "Complexity of sets"),
     ("06-polish-groups", "Polish groups and their actions"),
     ("08-borel-reducibility", "Equivalence relations and Borel reducibility"),
+    ("14-polish-subgroups", "Polish subgroups and operator ranges"),
+    ("17-proofs-polish-subgroups", "Proofs"),
 ]
 PROOF_STRAND = "Proofs"
 

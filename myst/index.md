@@ -12,8 +12,9 @@
 
 This is a prototype of a living, hypertextual reference work on Borel
 complexity: Polish spaces and standard Borel spaces, Polish groups and their
-actions, the Borel hierarchy and the Wadge order on sets, and the theory of
-definable equivalence relations under Borel reducibility. It is meant to grow:
+actions, the Borel hierarchy and the Wadge order on sets, the theory of
+definable equivalence relations under Borel reducibility, and the Borel
+complexity of Polish subgroups and of operator ranges. It is meant to grow:
 entries are added and revised over time. Hover over a reference to a
 definition or theorem to preview it.
 
@@ -33,7 +34,11 @@ $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ and the Cantor space $2^{\mathbb{N}}$
 carry the product of the discrete topologies. Topological groups are
 Hausdorff and actions are left actions. The Borel classes are written in
 boldface, $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$,
-$\boldsymbol{\Sigma}^1_1$, as in {cite}`Kechris1995`.
+$\boldsymbol{\Sigma}^1_1$, as in {cite}`Kechris1995`. In
+[](#sec-proofs-polish-subgroups)–[](#sec-proofs-operator-ranges),
+which reproduce the manuscript {cite}`LupiniPolishSubgroups2026`, the
+conventions of the manuscript apply: $\mathbb{N}=\{1,2,\dots\}$ and
+$\omega=\{0,1,\dots\}$.
 
 **Sources and contributing.** The encyclopaedia is built from the public
 repository <https://github.com/eulogica/borelcomplexity-encyclopaedia>. Every
@@ -48,6 +53,18 @@ the full text of the work cited for it, with the locator given there, and every
 bibliographic record against MathSciNet or Crossref. The short proofs follow
 the cited sources. The entries have not yet been reviewed by the editor or by
 experts.
+
+**Status of the entries on Polish subgroups.**
+[](#sec-polish-subgroups)–[](#sec-operator-ranges) were drafted
+with the help of an AI assistant from the editor's manuscript
+{cite}`LupiniPolishSubgroups2026` and from the full texts of the works cited,
+with every attribution and locator checked against the full text and every
+journal record against Crossref. Their terminology, in which Polish subgroups
+are the subgroups usually called Polishable, is that of the manuscript.
+[](#sec-proofs-polish-subgroups)–[](#sec-proofs-operator-ranges)
+reproduce the manuscript itself, an amended edition of the paper
+{cite}`LupiniJEMS2026` that incorporates the corrections of its Corrigendum
+{cite}`LupiniCorrigendum2026`; it has not been refereed.
 
 **The editor.** The encyclopaedia is edited by LogicArtificialis
 (<https://logicartificialis.org>). Its seal and one of its emblems, reproduced
@@ -92,5 +109,14 @@ entries/10-countable-borel
 entries/11-countable-structures
 entries/12-turbulence
 entries/13-benchmarks
+entries/14-polish-subgroups
+entries/15-complexity-classes
+entries/16-operator-ranges
+entries/17-proofs-polish-subgroups
+entries/18-proofs-complexity
+entries/19-proofs-coset-maps
+entries/20-proofs-existence
+entries/21-proofs-frechet-banach
+entries/22-proofs-operator-ranges
 bibliography
 ```
